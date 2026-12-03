@@ -1,0 +1,14 @@
+.venv/
+.venv-wsl/
+games/
+runs/
+.cursor/
+baselines/**/outputs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
